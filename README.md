@@ -1,4 +1,7 @@
 # MCU-32-bits-baremetal
-Atividades do curso de Introdução aos Microcontroladores de 32 bits - Virtus-CC
 
-Lab TIMER-UART: Projeto de Gerador de Senoide DDS via PWM e UART, utilizando-se de um filto RC.
+Atividades do curso de Introdução aos Microcontroladores de 32 bits – Virtus-CC.
+
+* **Lab GPIO-NVIC:** Controle de GPIO e interrupções externas (NVIC).
+* **[Lab Timer-UART](Lab%20Timer-UART%20STM32/README.md):** Gerador de senoide DDS via PWM e UART com filtro passa-baixas RC (STM32F407VET6).
+* **[Lab I2C](Lab%20I2C%20STM32/README.md):** Estimador de pose (Roll, Pitch e Yaw) com MPU6050, filtro complementar e display OLED SSD1306 (STM32F103C8T6).

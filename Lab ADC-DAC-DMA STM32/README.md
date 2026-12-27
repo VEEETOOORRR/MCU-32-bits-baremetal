@@ -4,7 +4,7 @@
 
 Projeto referente ao Laboratório de ADC, DAC e DMA, implementando um potenciômetro digital óptico (**LED + LDR** acoplados) controlado por uma palavra digital `uint8_t res` (0–255), com leitura da resistência via **ADC1**, atuação por **DAC (8 bits)** via *Look-Up Table* (**LUT**), recalibração em tempo real por **UART + DMA** e aplicação exemplo em rampa/fader.
 
-**Vídeo de demonstração:** *(inserir link do YouTube)*
+**Vídeo de demonstração:** [Link do YouTube](https://youtu.be/jLaW7yhFJFs)
 
 ---
 

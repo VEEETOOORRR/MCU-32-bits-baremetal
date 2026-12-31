@@ -5,7 +5,7 @@
 
 Projeto referente ao Laboratório de GPIO e NVIC, implementando do zero um protocolo de comunicação digital síncrono paralelo **half-duplex** de 8 bits utilizando exclusivamente pinos **GPIO** e interrupções externas (**EXTI/NVIC**), sem periféricos dedicados (UART/SPI/I²C). Inclui arbitragem segura por linha de posse (**`OWN`** em *Open-Drain*), verificação de integridade por **CRC-8** e handshake **ACK/NACK**.
 
-**Vídeo de demonstração:** *(inserir link do YouTube)*
+**Vídeo de demonstração:** [Link do YouTube](https://youtu.be/ZswXYCGI_rQ)
 
 ---
 
